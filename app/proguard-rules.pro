@@ -1,0 +1,3 @@
+-keep class org.apache.commons.net.** { *; }
+-keep class com.ftpstream.** { *; }
+-dontwarn org.apache.commons.net.**
